@@ -1,8 +1,5 @@
 # afterthougt's GitHub
 
-## 💡 About
-[![Tech Blog Badge](http://img.shields.io/badge/-Tech%20blog-black?style=flat-square&logo=github&link=https://afterthougt.github.io&target="_blank")](https://afterthougt.github.io)
-
 ## ⚡ GitHub Stats
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=afterthougt&show_icons=true&theme=github_light)
 
