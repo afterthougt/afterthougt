@@ -1,0 +1,24 @@
+# /etc/systemd/system/kakao-study-bot.service
+# 설치: sudo cp deploy/kakao-study-bot.service /etc/systemd/system/ && sudo systemctl enable --now kakao-study-bot
+# 로그: journalctl -u kakao-study-bot -f
+[Unit]
+Description=Kakao study bot (출석·공부시간·조문 퀴즈)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=bot
+WorkingDirectory=/opt/kakao-study-bot
+ExecStart=/usr/bin/node --env-file=/opt/kakao-study-bot/.env --disable-warning=ExperimentalWarning src/index.js
+Restart=on-failure
+RestartSec=5
+# 종료코드 2 = 토큰 오류·중복 연결 등 재시작해도 안 되는 상황 → 재시작 루프 방지
+RestartPreventExitStatus=2
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/opt/kakao-study-bot/data
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

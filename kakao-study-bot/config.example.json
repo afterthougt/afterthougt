@@ -1,0 +1,17 @@
+{
+  "botName": "변리봇",
+  "dayStartHour": 4,
+  "exams": [
+    { "id": "1차", "name": "제64회 변리사 1차", "date": null },
+    { "id": "2차", "name": "제64회 변리사 2차", "date": null }
+  ],
+  "schedule": { "morning": "07:00", "night": "23:30", "weeklyOnMonday": true },
+  "quiz": {
+    "laws": { "patent": 3, "trademark": 2, "design": 2, "utility": 1, "civil": 2, "civpro": 1 },
+    "schedule": ["12:30", "21:00"],
+    "expireMin": 30
+  },
+  "weather": { "enabled": true, "label": "서울", "lat": 37.5665, "lon": 126.978 },
+  "welcomeOnJoin": true,
+  "rankingMentions": true
+}
